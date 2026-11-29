@@ -96,6 +96,7 @@ Each release is a fully reproducible technical article: complete ComfyUI node ch
 | **v48.0** | 2026-11-17 | [A 58.8 s Vertical Narrated Video on 8 GB — Seven Segments, No Video Editor, and the Numerals the TTS Kept Misreading](docs/releases/v48.0_Hybrid-Talking-Head-58.8s-Seven-Segments-No-Editor.md) | Full write-up |
 | **v49.0** | 2026-11-28 | [llama.cpp 1.0 on 8 GB — 5 Models, Same Params: Reads Up to +32%, One Gen Path −42%, and Up to 881 MiB Back](docs/releases/v49.0_LlamaCpp-1.0-5-Model-Matrix.md) | Full write-up |
 | **v50.0** | 2026-12-01 | [DFlash2 Speculative Decoding on 8 GB — 54 Runs, Six Configs: 3.5–7.5× Slower, and the CPU-Draft Theory I Retracted](docs/releases/v50.0_DFlash2-BeeLlama-8GB-Speculative-Decoding-Slowdown.md) | Full write-up |
+| **v51.0** | 2026-12-02 | [Bonsai 2.5 on 8 GB — 30/30 from a 6 GB Ternary Quant, MTP at 1.97×, and the 1-Bit Model That Collapsed to 14/30](docs/releases/v51.0_Bonsai2.5-Ternary-30of30-MTP-1.97x-14-Model-Bench.md) | Full write-up |
 
 ---
 
